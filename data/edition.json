@@ -7,7 +7,39 @@
     "published": "2026-08-10",
     "next_review": "2027-01-10",
     "curator": "Dr Corrie Jonn Block",
-    "contact": "admin@coachcxo.com"
+    "contact": "admin@coachcxo.com",
+    "weights": [
+      [
+        "15%",
+        "Published body of work",
+        "Books with recognised trade or academic publishers. Peer-reviewed journal articles and book chapters. Research the coach originated rather than summarised. Recency is weighted: work in the last 36 months counts for more than a single title from 2009. Arabic-language and regional publication count equally with international trade publication."
+      ],
+      [
+        "25%",
+        "Teaching in public",
+        "Writing that transfers a method to the reader. Assessed <strong>channel-agnostically</strong> — a piece is judged on what it contains, not where it appeared. A strong essay on a paid platform outscores a weak one in a journal."
+      ],
+      [
+        "15%",
+        "Independent recognition",
+        "Juried, third-party honours, adjusted for interlink as set out below. Fee-paying platforms and memberships never count here."
+      ],
+      [
+        "15%",
+        "Generosity and openness",
+        "Scored on observable proxies, listed below. Each scored entry cites at least one specific, linkable instance. No instance, no score."
+      ],
+      [
+        "15%",
+        "Regional contribution",
+        "Building the profession in the Gulf, on the public record: leading a regional chapter of any professional body, faculty roles on accredited coach-education programmes delivered in the region, supervising and mentoring other coaches in the region, and disclosed work with national talent or leadership programmes."
+      ],
+      [
+        "15%",
+        "Practice standing and executive grounding",
+        "Professional qualification by any recognised route, read for what it certifies rather than which body issued it (see below). The coach's own senior leadership experience, where it is on the public record. Years in senior-executive practice, client tier where publicly disclosed by the coach or client, and faculty or institutional appointments."
+      ]
+    ]
   },
   "pages": {
     "about": {
@@ -81,12 +113,28 @@
           "insert": "generosity"
         },
         {
+          "h2": "Reading credentials"
+        },
+        {
+          "p": "A coaching method is only part of what executive coaching demands. Senior leaders frequently need a coach who can help them think for themselves and who can also give advice grounded in having carried similar responsibility. A general coaching credential shows the first well and the second hardly at all. No coaching body's credential is therefore taken as the mark of an executive coach, no credential is required, and none of the network's three lists rests on any one body's register."
+        },
+        {
+          "ul": [
+            "<strong>Accreditation in executive coaching, and graduate qualifications in executive coaching</strong> from a professional body, university or business school, carry more weight than a general coaching credential at a comparable level, since they assess executive work in particular.",
+            "<strong>General coaching credentials</strong>, whether from ICF, EMCC, the Association for Coaching or a similar body, are taken as evidence of coaching training and supervised practice. None of these bodies is ranked above another.",
+            "<strong>Regulated professions</strong> that keep a public register, practitioner psychology among them, are a credential route of their own and are read from the regulator's register.",
+            "<strong>Senior leadership experience of the coach's own</strong> is credited on its own terms, from the public record: an officer or director role, or leadership of a function or business. It is not a credential; it is where the ability to advise from experience is recognised.",
+            "<strong>Not treated as credentials:</strong> attendance certificates, licences to deliver a proprietary tool or programme, and membership of any body that does not assess its members.",
+            "<strong>Nothing connected to the curator</strong>, whether a credential, a qualification or a programme, counts on any list."
+          ]
+        },
+        {
           "h2": "The evidence standard"
         },
         {
           "ul": [
             "Each factual claim can be traced to a public source that can be cited, and the access date is recorded.",
-            "Credentials are reported as published, not as verified, unless they have been checked against the issuing body. The ICF register states in its own disclaimer that ICF does not verify the qualifications listed, so entries say “as published by” instead of implying that the register was checked.",
+            "Credentials are reported as published, not as verified, unless they have been checked with the issuing body. A number of registers, including ICF's, say in their own terms that they do not verify what they list, so entries say “as published by” instead of implying a check.",
             "If a claim cannot be sourced, it does not appear. No gap is filled by estimate or inference.",
             "Superlatives are credited, where they appear, to the person who made them.",
             "Clients are named only when the client or the coach has disclosed the engagement in public."
@@ -188,9 +236,9 @@
     }
   },
   "editorial_note": [
-    "This list asks a different question from its global sister ranking. A trade book with international distribution is a weak proxy for effectiveness in the Gulf, where much of the strongest work is done inside national talent programmes, family-business succession and public-sector leadership development. Ranking Gulf practitioners against a global bibliography would produce a list of expatriate authors rather than the best coaches in the region. Publication therefore carries less weight here, and regional contribution carries more.",
+    "This list asks a different question from its global sister ranking. A trade book with international distribution is a weak proxy for effectiveness in the Gulf, where much of the strongest work is done inside national talent programmes, family-business succession and public-sector leadership development. Ranking Gulf practitioners against a global bibliography would produce a list of expatriate authors rather than the best coaches in the region. Publication therefore carries less weight here, and regional contribution carries more. The weights on the method page reflect this.",
     "<strong>Two award programmes are excluded outright.</strong> Thinkers360 rankings are membership and self-nomination driven, not independent assessments, and are not treated as recognition here regardless of how they are described elsewhere. The same applies to commercial pay-to-attend industry award programmes.",
-    "<strong>Nine of the ten below are women.</strong> That is what the evidence produced rather than a target. Every candidate whose credentials could be corroborated on an ICF-owned property was female, and none of the three men in the researched pool met every criterion this methodology sets.",
+    "<strong>Credentials.</strong> Earlier editions of this list leaned on whether a coach's credential appeared on ICF's own websites. The method has since been revised so that no single body's register decides anything: accreditation in executive coaching, university qualifications, regulated professions and the coach's own senior leadership experience are all read, as the method page sets out. The January 2027 review re-scores every entry on that basis.",
     "<strong>Disclosed gap.</strong> Saudi Arabia is under-represented. The ICF Saudi chapter site blocks automated access, so its leadership could not be resolved. That is a limitation of this edition, not a judgement about Saudi practice, and it is the first thing the January review will address."
   ],
   "coaches": [
@@ -464,5 +512,11 @@
     }
   ],
   "not_included": [],
-  "outstanding": []
+  "outstanding": [],
+  "changelog": [
+    {
+      "date": "2026-12-02",
+      "text": "Method revised: credentials are now read across all recognised routes, with no single body's register used as a test, and this list's weights now give regional contribution its own place and books less. The positions below were set under the previous method; the review of 10 January 2027 re-scores every entry on the new basis."
+    }
+  ]
 }
