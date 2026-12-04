@@ -153,7 +153,7 @@
           "h2": "Review cycle"
         },
         {
-          "p": "This site is reviewed quarterly. The network's three rankings, this one, the women's list at <a href=\"https://csuitecoach.org/\">csuitecoach.org</a> and the global list at <a href=\"https://cxocoaches.com/\">cxocoaches.com</a>, are reviewed in staggered months, one each month, so each list keeps a genuine quarterly rhythm and the three do not all change on the same day. Changes from one edition to the next should be small, a position or two and only on evidence. If most of the names moved every quarter, it would not be a ranking."
+          "p": "This list is next reviewed on 10 January 2027. The network's three rankings, this one, the women's list at <a href=\"https://csuitecoach.org/\">csuitecoach.org</a> and the global list at <a href=\"https://cxocoaches.com/\">cxocoaches.com</a>, have their next reviews in consecutive months, so the three do not all change on the same day. Changes from one edition to the next should be small, a position or two and only on evidence. If most of the names moved at every review, it would not be a ranking."
         },
         {
           "p": "Every cycle checks each live claim again, renews sources and access dates, assesses the nomination queue against these criteria, and ends with a dated changelog saying what moved and why."
@@ -211,7 +211,7 @@
       "h1": "Nominate a coach practising in the Gulf",
       "blocks": [
         {
-          "meta": "At every quarterly review, nominations are assessed against the <a href=\"/about.html\">published rubric</a>. You can nominate yourself or another coach. A place is never guaranteed, and payment plays no part at any stage."
+          "meta": "At every review, nominations are assessed against the <a href=\"/about.html\">published rubric</a>. You can nominate yourself or another coach. A place is never guaranteed, and payment plays no part at any stage."
         },
         {
           "p": "The most useful nominations name particular published work, whether a paper, an essay, a talk or a framework the coach has given away, instead of listing accolades. Tell us what the coach wrote and what made it good."
@@ -224,7 +224,7 @@
         },
         {
           "ul": [
-            "Each one is read at the next quarterly review and assessed against the published rubric.",
+            "Each one is read at the next review and assessed against the published rubric.",
             "Nominations are held for this review cycle and the next, and are then deleted.",
             "The nominee's details are used editorially. A coach nominated by someone else is not put on any mailing list: no one can give marketing permission for another person. If that coach is listed, they get a single editorial email telling them, which carries its own opt-in link in case they want to hear more.",
             "When you submit, a record of the nomination is created in our mailing system so we can reply to you about it. This is editorial correspondence, not marketing.",
@@ -496,7 +496,7 @@
       "name": "Ebru Goksu Yildirim",
       "location": "Dubai, United Arab Emirates",
       "url": "https://www.aoec.com/uae/",
-      "text": "ICF PCC, AoEC faculty, CPCC from the Co-Active Training Institute, ORSC and systemic team coaching. Coaching individuals, executives and teams since 2011 after roughly twenty years as a senior marketing-communications professional across MENAT, working bilingually in English and Turkish."
+      "text": "ICF MCC, AoEC faculty, CPCC from the Co-Active Training Institute, ORSC and systemic team coaching. Coaching individuals, executives and teams since 2011 after roughly twenty years as a senior marketing-communications professional across MENAT, working bilingually in English and Turkish."
     },
     {
       "name": "Salman Amjad",

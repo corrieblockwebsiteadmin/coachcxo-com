@@ -1,7 +1,7 @@
 {
   "about.html": {
-    "lastmod": "2026-12-03",
-    "sha256": "cd2ab71ceb75c89fc6062b6abf2330745043b306ccbe724b92a1bb5114259241"
+    "lastmod": "2026-12-04",
+    "sha256": "dc86a6362c0f24b4d21ce9525712c7f3317fd15e1ecb4ced4070f3871a5ee644"
   },
   "coaches/carolann-philips.html": {
     "lastmod": "2026-12-03",
@@ -48,11 +48,11 @@
     "sha256": "0fa559760c3035cba00951e85544cfdb7c3db3ea9d438c158284d9b5774fc018"
   },
   "index.html": {
-    "lastmod": "2026-12-03",
-    "sha256": "c31045d2e4b9317121028ffe43813dd29b45e96c30974a4bd952f9510940d8a8"
+    "lastmod": "2026-12-04",
+    "sha256": "81f521e2b14ccc0ae9103cfc211a8e1de4db161358e21b32600ea514de7604e9"
   },
   "nominate.html": {
-    "lastmod": "2026-12-03",
-    "sha256": "ff6012bee009b964b2f682e713ef9e58200f9c279def7c113e8769a7c3978d60"
+    "lastmod": "2026-12-04",
+    "sha256": "329406bd8607530212a6cf5a4c3c0cd80d3e3917b3d46ed8294a5b93b8585698"
   }
 }
